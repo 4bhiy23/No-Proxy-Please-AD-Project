@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Roll Call",
+    "slug": "roll-call-attendance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      ["expo-image-picker", {
+        "photosPermission": "Roll Call uses your photo library to add student photos.",
+        "cameraPermission": "Roll Call uses your camera to take student photos.",
+        "microphonePermission": false
+      }]
+    ]
+  }
+}
